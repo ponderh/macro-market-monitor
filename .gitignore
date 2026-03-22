@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+*.so
+output/
+data/*.csv
+data/*.json
+!data/.gitkeep
+.env
+.venv/
+venv/
+*.log
+.DS_Store
